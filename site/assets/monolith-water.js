@@ -1,6 +1,6 @@
-/* Native, water-first renderer for Paper Shaders' Apache-2.0 Water GLSL.
+/* Native renderer for Paper Shaders' Apache-2.0 Water GLSL.
  * No React, packages, network services, or external runtime assets.
- * Water starts automatically; clicking switches to the double sine wave. */
+ * The double sine wave runs until the first click loads the water effect. */
 (async function () {
   const host = document.querySelector('.home .cap .mark');
   const lines = host && host.querySelector('.mark-a');
@@ -10,11 +10,12 @@
   const activate = document.createElement('button');
   activate.type = 'button';
   activate.className = 'monolith-water-activate';
-  activate.setAttribute('aria-label', 'Activate water effect on the Wild-Lake monolith');
+  activate.setAttribute('aria-label', 'Deploy Wild Water filter');
   activate.setAttribute('aria-pressed', 'false');
   host.setAttribute('role', 'group');
   host.classList.add('is-water-interactive');
   host.append(activate);
+  await new Promise(resolve => activate.addEventListener('click', resolve, { once: true }));
   activate.disabled = true;
   if (motion.matches) { activate.remove(); host.classList.remove('is-water-interactive'); return; }
   const canvas = document.createElement('canvas');
@@ -95,7 +96,7 @@
       const showing = ready && waterActive && !motion.matches;
       host.classList.toggle('has-water', showing);
       activate.setAttribute('aria-pressed', String(showing));
-      activate.setAttribute('aria-label', showing ? 'Switch to double sine wave' : 'Activate water effect on the Wild-Lake monolith');
+      activate.setAttribute('aria-label', showing ? 'Switch to double sine wave' : 'Deploy Wild Water filter');
       activate.disabled = motion.matches;
     }
     activate.addEventListener('click', () => {
