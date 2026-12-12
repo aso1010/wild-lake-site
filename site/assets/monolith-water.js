@@ -1,6 +1,6 @@
-/* Native, water-first renderer for Paper Shaders' Apache-2.0 Water GLSL.
+/* Native, click-activated renderer for Paper Shaders' Apache-2.0 Water GLSL.
  * No React, packages, network services, or external runtime assets.
- * Water starts automatically; clicking switches to the double sine wave. */
+ * The double sine wave starts first; clicking activates water and toggles back. */
 (async function () {
   const host = document.querySelector('.home .cap .mark');
   const lines = host && host.querySelector('.mark-a');
@@ -23,7 +23,7 @@
   const gl = canvas.getContext('webgl2', { alpha: true, antialias: false, powerPreference: 'low-power' });
   if (!gl) { activate.remove(); host.classList.remove('is-water-interactive'); return; }
   const waterSpeed = 0.4; // Slow, living ripples across a wind-touched lake.
-  let frame = 0, elapsed = 0, last = 0, visible = true, ready = false, revision = 0, waterActive = true;
+  let frame = 0, elapsed = 0, last = 0, visible = true, ready = false, revision = 0, waterActive = false;
   let program, texture, observer, resizeObserver;
   function fallback() {
     ready = false;
