@@ -1,10 +1,11 @@
 {
   "holding_entity": "Angel",
-  "holding_url": "https://theangel.biz/",
+  "holding_url": "https://angelventures.biz/",
   "principal": "Argelys Samuel Oriach",
   "principal_role": "Managing Principal, Angel",
   "resonance_hz": 7.83,
   "canonical_entity": "https://wildlakestudio.com/#organization",
-  "tier": "lab",
-  "datum_accent": "#D9381E"
+  "tier": "venture",
+  "datum_accent": "#D9381E",
+  "relationship": "Wild-Lake is a venture within Angel. Lab 783 is Angel’s infrastructure engine."
 }

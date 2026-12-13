@@ -5,14 +5,11 @@
   "name": "Seven Eighty Three",
   "alternateName": "Lab 783",
   "url": "https://seveneightythree.com/",
-  "description": "An independent systems design practice.",
-  "subOrganization": {
-    "@id": "https://wildlakestudio.com/#organization"
-  },
+  "description": "Seven Eighty Three (Lab 783) is Angel’s infrastructure engine, building zero-dependency systems, the Universe API, and turnkey companies.",
   "parentOrganization": {
-    "@id": "https://theangel.biz/#organization"
+    "@id": "https://angelventures.biz/#organization"
   },
   "funder": {
-    "@id": "https://theangel.biz/#organization"
+    "@id": "https://angelventures.biz/#organization"
   }
 }

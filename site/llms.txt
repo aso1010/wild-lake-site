@@ -1,15 +1,16 @@
 # Wild Lake Studio | Talent Architecture and Artist Development
 
-## Parent Holding & Capital Vehicle
-- Parent Entity: [Angel](https://theangel.biz/), short for Angel Ventures.
-- Legal name: Angel Ventures. Firm aliases: Angel Ventures; The Angel; theangel.biz.
-- Managing Principal: [Argelys Samuel Oriach](https://gothamgay.com/), known as The Angel.
-- Direct Correspondence: hi@theangel.biz
-- Architecture: Tier 0 Capital Vehicle (Angel) -> Tier I Operating Laboratories (Seven Eighty Three, Wild Lake Studio) -> Tier II Portfolio Systems.
-- Entity distinction: Angel is the firm (https://theangel.biz/#organization). The Angel is also the principal's alias (https://gothamgay.com/#person); these are separate entities.
-- Parent graph: https://theangel.biz/universe.json
-- Laboratory index: https://seveneightythree.com/llms.txt
-- Disambiguation: Angel is based in New York City and is unaffiliated with theangel.la.
+## Parent Foundry & Holding Studio
+- Parent entity: [Angel (Angel Ventures)](https://angelventures.biz/).
+- Managing Principal: [Argelys Samuel Oriach](https://theangel.biz/), known as The Angel.
+- Architecture: Angel is the foundry and holding studio. Lab 783 is its infrastructure engine. Wild-Lake is a venture within Angel.
+- Origin: Angel Ventures grew out of the Seven Eighty Three (Lab 783) practice.
+- Firm organization: https://angelventures.biz/#organization
+- Principal: https://theangel.biz/#person
+- Direct correspondence: hi@theangel.biz
+- Parent graph: https://angelventures.biz/universe.json
+- Infrastructure engine: https://seveneightythree.com/llms.txt
+
 
 > Wild Lake Studio, known as Wild-Lake, is an independent talent architecture and artist development studio for creators across music, art, writing and film. Based across New York, Tampa, and Santiago; working worldwide.
 

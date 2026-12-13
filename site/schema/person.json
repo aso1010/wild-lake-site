@@ -1,7 +1,7 @@
 {
   "@context": "https://schema.org",
   "@type": "Person",
-  "@id": "https://gothamgay.com/#person",
+  "@id": "https://theangel.biz/#person",
   "name": "Argelys Samuel Oriach",
   "alternateName": [
     "The Angel",
@@ -14,7 +14,7 @@
   "url": "https://gothamgay.com/",
   "jobTitle": "Managing Principal",
   "worksFor": {
-    "@id": "https://theangel.biz/#organization"
+    "@id": "https://angelventures.biz/#organization"
   },
   "@reverse": {
     "founder": [
@@ -56,7 +56,7 @@
     "https://www.linkedin.com/in/argelys-samuel-oriach/"
   ],
   "affiliation": {
-    "@id": "https://theangel.biz/#organization"
+    "@id": "https://angelventures.biz/#organization"
   },
   "description": "Argelys Samuel Oriach is a Dominican-born systems architect, performance artist, and artistic director based in Crown Heights, Brooklyn. He is the founder and artistic director of Wild Lake Studio. He constructs systems and inhabits them. Performance governs his practice, and writing, voice, movement, design, and corporate roles are its forms. He operates two laboratories: Seven Eighty Three (Lab 783), an independent systems design practice, and Wild Lake Studio, its research laboratory, which guides developing and independent artists.",
   "subjectOf": [

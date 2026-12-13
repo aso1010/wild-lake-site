@@ -6,10 +6,10 @@
   "legalName": "Wild Lake Studio LLC",
   "alternateName": "Wild-Lake",
   "url": "https://wildlakestudio.com",
-  "description": "Independent studio for creators across music, art, writing and film. Talent architecture and artist development.",
+  "description": "A venture within Angel providing artistic direction, talent architecture, and artist development for creators across music, art, writing and film.",
   "foundingDate": "2026",
   "founder": {
-    "@id": "https://gothamgay.com/#person"
+    "@id": "https://theangel.biz/#person"
   },
   "address": {
     "@type": "PostalAddress",
@@ -237,9 +237,9 @@
   },
   "slogan": "Wild-Lake is point zero for starmaking.",
   "parentOrganization": {
-    "@id": "https://theangel.biz/#organization"
+    "@id": "https://angelventures.biz/#organization"
   },
   "funder": {
-    "@id": "https://theangel.biz/#organization"
+    "@id": "https://angelventures.biz/#organization"
   }
 }

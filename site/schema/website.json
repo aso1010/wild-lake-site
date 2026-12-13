@@ -107,10 +107,10 @@
       "name": "About our founder | Wild Lake Studio",
       "description": "Argelys Samuel Oriach is a Dominican-born systems architect, performance artist, and artistic director based in Crown Heights, Brooklyn.",
       "mainEntity": {
-        "@id": "https://gothamgay.com/#person"
+        "@id": "https://theangel.biz/#person"
       },
       "about": {
-        "@id": "https://gothamgay.com/#person"
+        "@id": "https://theangel.biz/#person"
       },
       "isPartOf": {
         "@id": "https://wildlakestudio.com/#website"

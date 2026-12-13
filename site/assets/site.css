@@ -178,3 +178,5 @@ svg.link-arrow{display:inline-block;width:1em;height:1em;vertical-align:-.12em;f
 .founder-main .founder-practice-statement{max-width:65ch;margin:34px 0 0;padding-left:21px;border-left:1px solid var(--rule-color)}
 .founder-main .founder-practice-statement p{max-width:65ch}
 .founder-practice-statement footer{font-size:1rem;line-height:1.5;color:var(--muted-color)}
+
+.home #overview .statement-text.studio-affiliation{margin-bottom:21px}
