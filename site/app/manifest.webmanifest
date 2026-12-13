@@ -17,19 +17,19 @@
   ],
   "icons": [
     {
-      "src": "assets/icons/icon-192.9a065b14.png",
+      "src": "assets/icons/quiet-creek-192.0e794f91.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "assets/icons/icon-512.3295d325.png",
+      "src": "assets/icons/quiet-creek-512.73240595.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "assets/icons/icon-512.3295d325.png",
+      "src": "assets/icons/quiet-creek-maskable-512.19c1933e.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
@@ -42,7 +42,7 @@
       "url": "./#draw-1",
       "icons": [
         {
-          "src": "assets/icons/icon-192.9a065b14.png",
+          "src": "assets/icons/quiet-creek-192.0e794f91.png",
           "sizes": "192x192",
           "type": "image/png",
           "purpose": "any"
@@ -55,7 +55,7 @@
       "url": "./#log",
       "icons": [
         {
-          "src": "assets/icons/icon-192.9a065b14.png",
+          "src": "assets/icons/quiet-creek-192.0e794f91.png",
           "sizes": "192x192",
           "type": "image/png",
           "purpose": "any"
