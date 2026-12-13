@@ -27,11 +27,17 @@ for p in root.rglob('*.html'):
     if p==root/'index.html':
         if h.title!=home_search_title:errors.append('Homepage title differs')
         require('description',home_description)
+    elif p == root/'app/index.html':
+        if h.title != 'Quiet Creek Tarot': errors.append('Tarot app title differs')
     elif not h.title.endswith(' | Wild Lake Studio'):errors.append(f'{p.relative_to(root)}: title pattern differs')
     description=h.meta.get('description',[''])[0]
     if not description:errors.append(f'{p.relative_to(root)}: description missing')
     social_title=home_social_title if p==root/'index.html' else h.title
-    for key,value in {'title':h.title,'og:title':social_title,'twitter:title':social_title,'og:description':description,'twitter:description':description,'og:site_name':'Wild-Lake','og:type':'website','twitter:card':'summary','og:image':image,'og:image:secure_url':image,'twitter:image':image,'og:image:type':'image/png','og:image:width':'1200','og:image:height':'630','og:url':'https://wildlakestudio.com' if p==root/'index.html' else h.canonical}.items():require(key,value)
+    is_app = p == root/'app/index.html'
+    app_manifest = json.loads((root/'app/manifest.webmanifest').read_text())
+    app_icon = next(i['src'] for i in app_manifest['icons'] if i['sizes']=='512x512' and i['purpose']=='any')
+    preview_image = 'https://mirror.wildlakestudio.com/app/' + app_icon if is_app else image
+    for key,value in {'title':h.title,'og:title':social_title,'twitter:title':social_title,'og:description':description,'twitter:description':description,'og:site_name':'Quiet Creek Tarot' if is_app else 'Wild-Lake','og:type':'website','twitter:card':'summary','og:image':preview_image,'og:image:secure_url':preview_image,'twitter:image':preview_image,'og:image:type':'image/png','og:image:width':'512' if is_app else '1200','og:image:height':'512' if is_app else '630','og:url':'https://wildlakestudio.com' if p==root/'index.html' else h.canonical}.items():require(key,value)
     for key in ['og:image:alt','twitter:image:alt']:
         if len(h.meta.get(key,[]))!=1 or not h.meta[key][0]:errors.append(f'{p.relative_to(root)}: image alt missing or duplicated')
 preview=root/'assets/social/wild-lake-clean-edge-v3.png'

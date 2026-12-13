@@ -2,7 +2,7 @@
 // and FILES at compile. Everything is precached on install and served from cache, so the app
 // opens with no network at all. A new build installs beside the old one and waits until the
 // reader taps Update; a reading in progress is never reloaded out from under them.
-const VERSION = '6ad751d71c5d';
+const VERSION = '230452cfcbbe';
 const PREFIX = 'quiet-creek-tarot-';
 const CACHE = PREFIX + VERSION;
 const FILES = ["./", "assets/fonts/Archivo-Variable.c2193589.woff2", "assets/fonts/JetBrainsMono-Variable.98f8fe00.woff2", "assets/icons/quiet-creek-180.6d3f528a.png", "assets/icons/quiet-creek-192.0e794f91.png", "assets/icons/quiet-creek-512.73240595.png", "manifest.webmanifest", "assets/icons/quiet-creek-maskable-512.19c1933e.png"];

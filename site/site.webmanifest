@@ -1,35 +1,66 @@
 {
-  "name": "Wild Lake Studio",
-  "short_name": "Wild Lake Studio",
-  "start_url": "/",
-  "scope": "/",
+  "id": "/",
+  "name": "Quiet Creek Tarot",
+  "short_name": "Quiet Creek Tarot",
+  "description": "A tarot app for artists and creators. 78 original cards with no meanings: you read the images and write your own interpretation. Works offline.",
+  "lang": "en-US",
+  "dir": "ltr",
+  "start_url": "/app/",
+  "scope": "/app/",
   "display": "standalone",
+  "orientation": "portrait",
   "background_color": "#000000",
   "theme_color": "#000000",
+  "categories": [
+    "lifestyle",
+    "art"
+  ],
   "icons": [
     {
-      "src": "/icon-192.png?v=af25891ad5",
+      "src": "/app/assets/icons/quiet-creek-192.0e794f91.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/icon-512.png?v=af25891ad5",
+      "src": "/app/assets/icons/quiet-creek-512.73240595.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/icon-192.png?v=af25891ad5",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "maskable"
-    },
-    {
-      "src": "/icon-512.png?v=af25891ad5",
+      "src": "/app/assets/icons/quiet-creek-maskable-512.19c1933e.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Draw one card",
+      "short_name": "One card",
+      "url": "/app/#draw-1",
+      "icons": [
+        {
+          "src": "/app/assets/icons/quiet-creek-192.0e794f91.png",
+          "sizes": "192x192",
+          "type": "image/png",
+          "purpose": "any"
+        }
+      ]
+    },
+    {
+      "name": "Open the Log",
+      "short_name": "Log",
+      "url": "/app/#log",
+      "icons": [
+        {
+          "src": "/app/assets/icons/quiet-creek-192.0e794f91.png",
+          "sizes": "192x192",
+          "type": "image/png",
+          "purpose": "any"
+        }
+      ]
     }
   ]
 }
