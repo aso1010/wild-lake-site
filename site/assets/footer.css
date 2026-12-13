@@ -11,3 +11,5 @@
 @media(max-width:800px){.footer-columns{grid-template-columns:1fr;gap:34px}.studio-footer .footer-mark{margin-bottom:34px}.footer-position p br{display:none}}
 
 .legal-notice{font-size:1rem;line-height:1.618;color:var(--muted-color);max-width:85ch;margin:34px 0 0}
+
+.studio-footer .holding-attribution{margin-top:21px}
