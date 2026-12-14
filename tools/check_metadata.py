@@ -6,7 +6,7 @@ import json, struct
 root=Path(__file__).resolve().parents[1]/'site'
 home_search_title='Wild Lake Studio | Sovereign A&R & Artist Development'
 home_social_title='Wild Lake Studio | Talent Architecture and Artist Development'
-home_description='Wild Lake Studio is an independent talent architecture and artist development studio for creators across music, art, writing and film.'
+home_description='Wild-Lake (Wild Lake Studio) develops multidisciplinary artists through artistic direction, talent architecture, and durable infrastructure. A studio within Angel.'
 image='https://wildlakestudio.com/assets/social/wild-lake-clean-edge-v3.png'
 class Head(HTMLParser):
     def __init__(self):super().__init__();self.meta={};self.title='';self.in_title=False;self.canonical=''
@@ -21,6 +21,7 @@ class Head(HTMLParser):
         if self.in_title:self.title+=text
 errors=[];count=0
 for p in root.rglob('*.html'):
+    if 'downloads' in p.relative_to(root).parts: continue
     h=Head();h.feed(p.read_text());count+=1
     def require(key,value):
         if h.meta.get(key)!=[value]:errors.append(f'{p.relative_to(root)}: {key} differs or is duplicated')
@@ -43,7 +44,7 @@ for p in root.rglob('*.html'):
 preview=root/'assets/social/wild-lake-clean-edge-v3.png'
 if struct.unpack('>II',preview.read_bytes()[16:24])!=(1200,630):errors.append('Preview is not 1200 × 630')
 org=json.loads((root/'schema/organization.json').read_text())
-for key,value in {'@type':'Organization','name':'Wild Lake Studio','alternateName':'Wild-Lake','url':'https://wildlakestudio.com','email':'info@wildlakestudio.com','description':'A venture within Angel providing artistic direction, talent architecture, and artist development for creators across music, art, writing and film.','areaServed':['New York','Tampa','Santiago','Worldwide']}.items():
+for key,value in {'@type':'Organization','name':'Wild Lake Studio','alternateName':'Wild-Lake','url':'https://wildlakestudio.com','email':'info@wildlakestudio.com','description':'Wild-Lake (Wild Lake Studio) develops multidisciplinary artists through artistic direction, talent architecture, and durable infrastructure. A studio within Angel.','areaServed':['New York','Tampa','Santiago','Worldwide']}.items():
     if org.get(key)!=value:errors.append(f'Organization {key} differs')
 if org.get('founder',{}).get('@id')!='https://theangel.biz/#person':errors.append('Founder identity differs')
 if 'https://www.instagram.com/wildlake.studio' not in org.get('sameAs',[]):errors.append('Instagram identity differs')

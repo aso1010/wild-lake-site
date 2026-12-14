@@ -4,7 +4,7 @@
   "@id": "https://wildlakestudio.com/#website",
   "url": "https://wildlakestudio.com/",
   "name": "Wild Lake Studio | Talent Architecture and Artist Development",
-  "description": "Wild Lake Studio is an independent talent architecture and artist development studio for creators across music, art, writing and film.",
+  "description": "Wild-Lake (Wild Lake Studio) develops multidisciplinary artists through artistic direction, talent architecture, and durable infrastructure. A studio within Angel.",
   "inLanguage": "en-US",
   "publisher": {
     "@id": "https://wildlakestudio.com/#organization"
@@ -22,7 +22,7 @@
       "@id": "https://wildlakestudio.com/#home",
       "url": "https://wildlakestudio.com/",
       "name": "Wild Lake Studio | Talent Architecture and Artist Development",
-      "description": "Wild Lake Studio is an independent talent architecture and artist development studio for creators across music, art, writing and film.",
+      "description": "Wild-Lake (Wild Lake Studio) develops multidisciplinary artists through artistic direction, talent architecture, and durable infrastructure. A studio within Angel.",
       "inLanguage": "en-US",
       "isPartOf": {
         "@id": "https://wildlakestudio.com/#website"
@@ -459,7 +459,8 @@
         "@type": "Organization",
         "@id": "https://wildlakestudio.com/#organization",
         "name": "Wild Lake Studio",
-        "slogan": "Wild-Lake is point zero for starmaking."
+        "slogan": "Wild-Lake is point zero for starmaking.",
+        "description": "Wild-Lake (Wild Lake Studio) develops multidisciplinary artists through artistic direction, talent architecture, and durable infrastructure. A studio within Angel."
       },
       "isPartOf": {
         "@id": "https://wildlakestudio.com/#website"
@@ -585,7 +586,8 @@
         "@type": "Organization",
         "@id": "https://wildlakestudio.com/#organization",
         "name": "Wild Lake Studio",
-        "slogan": "Wild-Lake is point zero for starmaking."
+        "slogan": "Wild-Lake is point zero for starmaking.",
+        "description": "Wild-Lake (Wild Lake Studio) develops multidisciplinary artists through artistic direction, talent architecture, and durable infrastructure. A studio within Angel."
       },
       "isPartOf": {
         "@id": "https://wildlakestudio.com/#website"
