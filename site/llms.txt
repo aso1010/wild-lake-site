@@ -1,9 +1,9 @@
 # Wild Lake Studio | Talent Architecture and Artist Development
 
 ## Parent Foundry & Holding Studio
-- Parent entity: [Angel (Angel Ventures)](https://angelventures.biz/).
+- Parent entity: [Angel Ventures (Angel)](https://angelventures.biz/).
 - Managing Principal: [Argelys Samuel Oriach](https://theangel.biz/), known as The Angel.
-- Architecture: Angel is the foundry and holding studio. Lab 783 is its infrastructure engine. Wild-Lake is a venture within Angel.
+- Architecture: Angel Ventures is the house and venture foundry. Lab 783 is its infrastructure engine. Wild-Lake is a venture within Angel Ventures.
 - Origin: Angel Ventures grew out of the Seven Eighty Three (Lab 783) practice.
 - Firm organization: https://angelventures.biz/#organization
 - Principal: https://theangel.biz/#person
