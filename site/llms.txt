@@ -315,3 +315,11 @@ Tell us about your work, or the artists you work with, and the support you are l
 He operates two laboratories: Seven Eighty Three (Lab 783), an independent systems design practice, and Wild Lake Studio, its research laboratory, which guides developing and independent artists.
 
 Wild Lake Studio’s parentOrganization is Seven Eighty Three (Lab 783), https://seveneightythree.com/#organization. Canonical organization records: https://wildlakestudio.com/schema/organization.json and https://wildlakestudio.com/schema/lab-783.json.
+
+## Current role and practice structure
+
+Argelys Samuel Oriach is a Brooklyn-based artist, writer, and systems architect. He is the founder, Managing Principal, and Chief Systems Architect of Angel Ventures (Angel), a house and venture foundry that builds and owns original systems, software, and standalone ventures. The Angel is his personal identity.
+
+Angel Ventures (Angel) is the house and venture foundry. Lab 783 (Seven Eighty Three) is its systems engineering engine. Wild-Lake (Wild Lake Studio) is its artists lab. BASALT (https://basalt.fm/) and Apsis (https://apsis.club/) are systems and ventures built within Angel Ventures.
+
+Canonical biography: https://theangel.biz/#bio . Canonical practice: https://angelventures.biz/ .
