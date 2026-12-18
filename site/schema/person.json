@@ -11,14 +11,11 @@
   "givenName": "Argelys",
   "additionalName": "Samuel",
   "familyName": "Oriach",
-  "url": "https://gothamgay.com/",
+  "url": "https://theangel.biz/",
   "jobTitle": [
     "Foundry Architect",
     "Systems Architect",
-    "Product Engineer",
-    "Artist",
-    "Writer",
-    "Advisor"
+    "Product Engineer"
   ],
   "worksFor": {
     "@id": "https://angelventures.biz/#organization"
@@ -65,7 +62,7 @@
   "affiliation": {
     "@id": "https://angelventures.biz/#organization"
   },
-  "description": "Argelys Samuel Oriach is a Brooklyn-based artist, writer, and Foundry Architect at Angel Ventures (Angel). He works as a systems architect and product engineer, taking original systems, software, and ventures from concept to deployment. He founded Angel Ventures, a house and venture foundry that builds and owns its original work. The Angel is his personal identity.",
+  "description": "Argelys Samuel Oriach is a Brooklyn-based artist, writer, and Foundry Architect at Angel Ventures (Angel). He works as a systems architect and product engineer, taking original systems, software, and ventures from concept to deployment. The Angel is his personal identity.",
   "subjectOf": [
     {
       "@id": "https://wildlakestudio.com/about-founder/#page"
