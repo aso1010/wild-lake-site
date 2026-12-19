@@ -1,11 +1,11 @@
 {
-  "holding_entity": "Angel Ventures",
+  "holding_entity": "Angel",
   "holding_url": "https://angelventures.biz/",
   "principal": "Argelys Samuel Oriach",
-  "principal_role": "Foundry Architect, Angel Ventures",
+  "principal_role": "Foundry Architect at Angel",
   "resonance_hz": 7.83,
   "canonical_entity": "https://wildlakestudio.com/#organization",
   "tier": "venture",
   "datum_accent": "#D9381E",
-  "relationship": "Wild-Lake is a venture within Angel Ventures. Lab 783 is Angel Ventures’ infrastructure engine."
+  "relationship": "Wild-Lake is a venture within Angel. Lab 783 is Angel’ infrastructure engine."
 }

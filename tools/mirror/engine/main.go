@@ -223,7 +223,7 @@ func build(args []string) {
 		}
 	}
 
-	wl, site, person := *origin+"/#organization", *origin+"/#website", "https://theangel.biz/#person"
+	wl, site, person := *origin+"/#organization", *origin+"/#website", "https://argelysoriach.com/#person"
 	blog := *origin + "/quiet-creek/#blog"
 	app, deckID := url+"#app", url+"#deck"
 	pageNodes := []node{

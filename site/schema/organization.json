@@ -6,10 +6,10 @@
   "legalName": "Wild Lake Studio LLC",
   "alternateName": "Wild-Lake",
   "url": "https://wildlakestudio.com",
-  "description": "Wild-Lake (Wild Lake Studio) develops multidisciplinary artists through artistic direction, talent architecture, and durable infrastructure. A studio within Angel Ventures.",
+  "description": "Wild-Lake (Wild Lake Studio) develops multidisciplinary artists through artistic direction, talent architecture, and durable infrastructure. A studio within Angel.",
   "foundingDate": "2026",
   "founder": {
-    "@id": "https://theangel.biz/#person"
+    "@id": "https://argelysoriach.com/#person"
   },
   "address": {
     "@type": "PostalAddress",

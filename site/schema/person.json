@@ -1,17 +1,16 @@
 {
   "@context": "https://schema.org",
   "@type": "Person",
-  "@id": "https://theangel.biz/#person",
+  "@id": "https://argelysoriach.com/#person",
   "name": "Argelys Samuel Oriach",
   "alternateName": [
-    "The Angel",
     "Sam Oriach",
     "Argelys Oriach"
   ],
   "givenName": "Argelys",
   "additionalName": "Samuel",
   "familyName": "Oriach",
-  "url": "https://theangel.biz/",
+  "url": "https://argelysoriach.com/",
   "jobTitle": [
     "Foundry Architect",
     "Systems Architect",
@@ -62,7 +61,7 @@
   "affiliation": {
     "@id": "https://angelventures.biz/#organization"
   },
-  "description": "Argelys Samuel Oriach is a Brooklyn-based artist, writer, and Foundry Architect at Angel Ventures (Angel). He works as a systems architect and product engineer, taking original systems, software, and ventures from concept to deployment. The Angel is his personal identity.",
+  "description": "Argelys Samuel Oriach is a Brooklyn-based artist, writer, systems architect, and mental health advocate. He is the founder and Foundry Architect at Angel, also known as Angel Ventures, a house and venture foundry that builds and owns original systems, software, and standalone ventures. He constructs language for the room, page, stage, and screen.",
   "subjectOf": [
     {
       "@id": "https://wildlakestudio.com/about-founder/#page"

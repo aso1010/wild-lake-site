@@ -1,12 +1,12 @@
 # Wild Lake Studio | Talent Architecture and Artist Development
 
 ## Parent Foundry & Holding Studio
-- Parent entity: [Angel Ventures (Angel)](https://angelventures.biz/).
-- Foundry Architect: [Argelys Samuel Oriach](https://theangel.biz/), known as The Angel.
-- Architecture: Angel Ventures is the house and venture foundry. Lab 783 is its infrastructure engine. Wild-Lake is a venture within Angel Ventures.
-- Origin: Angel Ventures grew out of the Seven Eighty Three (Lab 783) practice.
+- Parent entity: [Angel, also known as Angel Ventures](https://angelventures.biz/).
+- Foundry Architect: [Argelys Samuel Oriach](https://argelysoriach.com/).
+- Architecture: Angel is the house and venture foundry. Lab 783 is its infrastructure engine. Wild-Lake is a venture within Angel.
+- Origin: Angel grew out of the Seven Eighty Three (Lab 783) practice.
 - Firm organization: https://angelventures.biz/#organization
-- Principal: https://theangel.biz/#person
+- Principal: https://argelysoriach.com/#person
 - Direct correspondence: hi@theangel.biz
 - Parent graph: https://angelventures.biz/universe.json
 - Infrastructure engine: https://seveneightythree.com/llms.txt
@@ -318,8 +318,8 @@ Wild Lake Studio’s parentOrganization is Seven Eighty Three (Lab 783), https:/
 
 ## Current role and practice structure
 
-Argelys Samuel Oriach is a Brooklyn-based artist, writer, and Foundry Architect at Angel Ventures (Angel). He works as a systems architect and product engineer, taking original systems, software, and ventures from concept to deployment. He founded Angel Ventures, a house and venture foundry that builds and owns its original work. The Angel is his personal identity.
+Argelys Samuel Oriach is a Brooklyn-based artist, writer, and Foundry Architect at Angel, also known as Angel Ventures. He works as a systems architect and product engineer, taking original systems, software, and ventures from concept to deployment. He founded Angel, a house and venture foundry that builds and owns its original work.
 
-Angel Ventures (Angel) is the house and venture foundry. Lab 783 (Seven Eighty Three) is its systems engineering engine. Wild-Lake (Wild Lake Studio) is its artists lab. BASALT (https://basalt.fm/) and Apsis (https://apsis.club/) are systems and ventures built within Angel Ventures.
+Angel, also known as Angel Ventures is the house and venture foundry. Lab 783 (Seven Eighty Three) is its systems engineering engine. Wild-Lake (Wild Lake Studio) is its artists lab. BASALT (https://basalt.fm/) and Apsis (https://apsis.club/) are systems and ventures built within Angel.
 
-Canonical biography: https://theangel.biz/#bio . Canonical practice: https://angelventures.biz/ .
+Canonical biography: https://argelysoriach.com/#bio . Canonical practice: https://angelventures.biz/ .

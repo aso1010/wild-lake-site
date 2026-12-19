@@ -136,10 +136,10 @@
     },
     {
       "@type": "Person",
-      "@id": "https://theangel.biz/#person",
+      "@id": "https://argelysoriach.com/#person",
       "name": "Argelys Samuel Oriach",
-      "description": "Argelys Samuel Oriach is a Brooklyn-based artist, writer, and Foundry Architect at Angel Ventures (Angel). He works as a systems architect and product engineer, taking original systems, software, and ventures from concept to deployment. The Angel is his personal identity.",
-      "url": "https://theangel.biz/",
+      "description": "Argelys Samuel Oriach is a Brooklyn-based artist, writer, systems architect, and mental health advocate. He is the founder and Foundry Architect at Angel, also known as Angel Ventures, a house and venture foundry that builds and owns original systems, software, and standalone ventures. He constructs language for the room, page, stage, and screen.",
+      "url": "https://argelysoriach.com/",
       "sameAs": [
         "https://argelysoriach.com/",
         "https://www.linkedin.com/in/argelys-samuel-oriach"
@@ -577,30 +577,29 @@
     {
       "@type": "Organization",
       "@id": "https://angelventures.biz/#organization",
-      "name": "Angel Ventures",
-      "legalName": "Angel Ventures",
-      "alternateName": "Angel",
+      "name": "Angel",
+      "legalName": "Angel",
+      "alternateName": "Angel Ventures",
       "url": "https://angelventures.biz/",
       "email": "hi@theangel.biz",
       "founder": {
-        "@id": "https://theangel.biz/#person"
+        "@id": "https://argelysoriach.com/#person"
       },
-      "disambiguatingDescription": "Angel Ventures is the company name; Angel is its short name. The Angel is founder Argelys Samuel Oriach’s personal identity at theangel.biz. The practice is based at angelventures.biz.",
-      "description": "Angel Ventures, also known as Angel, is a house and venture foundry created by Argelys Samuel Oriach. It builds and owns original systems, software, and standalone ventures, including BASALT at basalt.fm and Apsis at apsis.club."
+      "disambiguatingDescription": "Angel is the official company name, also known as Angel Ventures. Argelys Samuel Oriach is its founder and Foundry Architect. His personal website is argelysoriach.com.",
+      "description": "Angel, also known as Angel Ventures, is a house and venture foundry created by Argelys Samuel Oriach. It builds and owns original systems, software, and standalone ventures, including BASALT at basalt.fm and Apsis at apsis.club."
     },
     {
       "@type": "Person",
-      "@id": "https://theangel.biz/#person",
+      "@id": "https://argelysoriach.com/#person",
       "name": "Argelys Samuel Oriach",
       "alternateName": [
-        "The Angel",
         "Sam Oriach",
         "Argelys Oriach"
       ],
       "givenName": "Argelys",
       "additionalName": "Samuel",
       "familyName": "Oriach",
-      "url": "https://theangel.biz/",
+      "url": "https://argelysoriach.com/",
       "jobTitle": [
         "Foundry Architect",
         "Systems Architect",
@@ -651,7 +650,7 @@
       "affiliation": {
         "@id": "https://angelventures.biz/#organization"
       },
-      "description": "Argelys Samuel Oriach is a Brooklyn-based artist, writer, and Foundry Architect at Angel Ventures (Angel). He works as a systems architect and product engineer, taking original systems, software, and ventures from concept to deployment. The Angel is his personal identity.",
+      "description": "Argelys Samuel Oriach is a Brooklyn-based artist, writer, systems architect, and mental health advocate. He is the founder and Foundry Architect at Angel, also known as Angel Ventures, a house and venture foundry that builds and owns original systems, software, and standalone ventures. He constructs language for the room, page, stage, and screen.",
       "subjectOf": [
         {
           "@id": "https://wildlakestudio.com/about-founder/#page"

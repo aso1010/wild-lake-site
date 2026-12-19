@@ -27,7 +27,7 @@
       },
       "browserRequirements": "Drawing and the log need JavaScript; the opening spread renders without it.",
       "creator": {
-        "@id": "https://theangel.biz/#person"
+        "@id": "https://argelysoriach.com/#person"
       },
       "datePublished": "2026-11-05",
       "description": "A tarot mirror for artists and creators. Choose one to four cards, breathe, hold a question, then shuffle, stop and deal. Read the images. Write your own interpretation.",
@@ -53,7 +53,7 @@
       "@id": "https://wildlakestudio.com/mirror/#deck",
       "@type": "CreativeWork",
       "creator": {
-        "@id": "https://theangel.biz/#person"
+        "@id": "https://argelysoriach.com/#person"
       },
       "description": "78 original cards, 22 major arcana and four suits of 14 (wands, cups, swords, pentacles), drawn as solid geometry in #FFFFFF on #000000. Card names only; no meanings.",
       "isPartOf": {
